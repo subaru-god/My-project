@@ -4,7 +4,6 @@ int isLeapYear(int input);
 
 void main() {
     int input;
-    int result;
 
     while(1) {
         printf("判定したい年を入力してください（負の値で終了）：");
