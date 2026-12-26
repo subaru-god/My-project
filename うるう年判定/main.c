@@ -6,7 +6,7 @@ void main() {
     int input;
 
     while(1) {
-        printf("”»’è‚µ‚½‚¢”N‚ğ“ü—Í‚µ‚Ä‚­‚¾‚³‚¢i•‰‚Ì’l‚ÅI—¹jF");
+        printf("åˆ¤å®šã—ãŸã„å¹´ã‚’å…¥åŠ›ã—ã¦ãã ã•ã„ï¼ˆè² ã®å€¤ã§çµ‚äº†ï¼‰ï¼š");
         scanf("%d", &input);
 
         if(input < 0) {
@@ -14,16 +14,16 @@ void main() {
         }
 
         if(isLeapYear(input) == 0) {
-            printf("\n%d”N‚Í‚¤‚é‚¤”N‚Å‚·B\n\n", input);
+            printf("\n%då¹´ã¯ã†ã‚‹ã†å¹´ã§ã™ã€‚\n\n", input);
         }else {
-            printf("\n%d”N‚Í‚¤‚é‚¤”N‚Å‚Í‚ ‚è‚Ü‚¹‚ñB\n\n", input);
+            printf("\n%då¹´ã¯ã†ã‚‹ã†å¹´ã§ã¯ã‚ã‚Šã¾ã›ã‚“ã€‚\n\n", input);
         }
     }
 }
 
 int isLeapYear(int input) {
-    if(input % 4 == 0) {
-        if(input % 1000 != 0) {
+    if(input % 4 == 0 && input % 100 != 0) || input % 400 == 0) {
+        if() {
             return 0;
         }
     }
